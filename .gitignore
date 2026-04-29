@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env.local
+logs/*.log
+.ipynb_checkpoints/
+.DS_Store
